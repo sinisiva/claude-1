@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Sign In</h1>
+    <form id="login-form" novalidate>
+      <div class="field">
+        <label for="username">Username</label>
+        <input
+          type="text"
+          id="username"
+          name="username"
+          autocomplete="username"
+          placeholder="3-20 chars, letters/numbers/underscore"
+          required
+        />
+        <p class="hint">Starts with a letter, 3-20 characters, letters/numbers/underscores only.</p>
+        <p class="error" id="username-error" role="alert"></p>
+      </div>
+
+      <div class="field">
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          autocomplete="new-password"
+          placeholder="At least 8 characters"
+          required
+        />
+        <p class="hint">At least 8 characters, with uppercase, lowercase, a number, and a special character.</p>
+        <p class="error" id="password-error" role="alert"></p>
+      </div>
+
+      <button type="submit" id="submit-btn">Submit</button>
+      <p class="status" id="form-status" role="status"></p>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
